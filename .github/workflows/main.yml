@@ -106,3 +106,5 @@ jobs:
           name: Dopamine
           path: |
             ${{ github.workspace }}/Application/Dopamine.ipa
+            ${{ github.workspace }}/Standalone/Dopamine.tar
+            ${{ github.workspace }}/BaseBin/dopamine/dopamine
